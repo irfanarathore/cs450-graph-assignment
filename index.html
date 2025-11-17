@@ -1,0 +1,30 @@
+<!--
+  To deploy:
+  1. Commit index.html, InteractiveStreamGraph.js (and style.css if any) to GitHub.
+  2. Enable GitHub Pages for this repo (Settings → Pages → Deploy from branch, main /root).
+  3. Open the GitHub Pages URL and test the upload + streamgraph.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Streamgraph Visualization</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>Upload a CSV File</h1>
+  
+  <div id="upload-container">
+    <input type="file" id="csvFile" accept=".csv">
+    <button id="uploadBtn">Begin</button>
+    <span id="fileName"></span>
+  </div>
+
+  <div id="visualization"></div>
+
+  <script src="InteractiveStreamGraph.js"></script>
+</body>
+</html>
+
